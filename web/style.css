@@ -1,0 +1,24 @@
+:root { color-scheme: light dark; --bg: #f6f7f9; --card: #fff; --text: #16181d; --muted: #5d6573; --line: #d9dde4; --accent: #2f9e44; --critical: #c92a2a; --warning: #b26b00; --info: #1c7ed6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #111317; --card: #1a1d23; --text: #e9ecf1; --muted: #9aa3b2; --line: #2c313a; --critical: #ff6b6b; --warning: #ffb84d; --info: #66b2ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 16px 48px; }
+h1 { margin: 0 0 4px; font-size: 28px; }
+.lead, footer, dt { color: var(--muted); }
+.drop { display: block; margin: 20px 0 12px; padding: 28px; border: 2px dashed var(--line); border-radius: 10px; text-align: center; cursor: pointer; background: var(--card); }
+.drop.active, .drop:hover { border-color: var(--accent); }
+textarea { width: 100%; min-height: 220px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: inherit; font: 13px/1.45 ui-monospace, monospace; }
+.row { display: flex; gap: 12px; align-items: center; margin: 12px 0 24px; }
+button { padding: 10px 22px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }
+#error { color: var(--critical); }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin: 0 0 16px; }
+dl div { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+dt { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+dd { margin: 0; font-weight: 600; }
+.issue { margin-bottom: 12px; padding: 16px; border: 1px solid var(--line); border-left: 4px solid var(--info); border-radius: 8px; background: var(--card); }
+.issue.critical { border-left-color: var(--critical); } .issue.warning { border-left-color: var(--warning); }
+.issue h2 { margin: 0 0 6px; font-size: 18px; }
+.issue small { color: var(--muted); font-weight: 400; }
+.issue pre { overflow-x: auto; padding: 8px; border-radius: 6px; background: var(--bg); font-size: 12px; }
+footer { margin-top: 32px; font-size: 14px; }
+a { color: var(--accent); }

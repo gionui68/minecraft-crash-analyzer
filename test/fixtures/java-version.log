@@ -1,0 +1,4 @@
+[main/INFO]: Loading Minecraft 1.21.4 with Fabric Loader 0.16.9
+Exception in thread "main" java.lang.UnsupportedClassVersionError: net/fabricmc/loader/impl/launch/knot/KnotClient has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
+Process exited with exit code 1
+C:\Users\Steve\AppData\Roaming\.minecraft\logs\latest.log

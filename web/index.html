@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Crash Analyzer (local)</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<main>
+  <h1>Minecraft Crash Analyzer</h1>
+  <p class="lead">Paste a crash report or <code>latest.log</code>, or drop the file below. Everything runs in this page; nothing is uploaded.</p>
+  <label id="drop" class="drop">
+    <input id="file" type="file" accept=".txt,.log,text/plain" hidden>
+    <span>Drop a log file here or click to choose one</span>
+  </label>
+  <textarea id="log" spellcheck="false" placeholder="---- Minecraft Crash Report ----"></textarea>
+  <div class="row"><button id="run" type="button">Analyze</button><span id="error" role="alert"></span></div>
+  <section id="result" hidden>
+    <dl id="meta"></dl>
+    <div id="issues"></div>
+  </section>
+  <footer>Online version with more Minecraft tools: <a href="https://mctoolbox.net/crash-report-analyzer">mctoolbox.net/crash-report-analyzer</a></footer>
+</main>
+<script type="module" src="/web/app.js"></script>
+</body>
+</html>

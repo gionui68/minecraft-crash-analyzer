@@ -1,0 +1,20 @@
+{
+  "name": "minecraft-crash-analyzer",
+  "version": "1.0.0",
+  "description": "Read a Minecraft crash report or latest.log and explain the likely cause. Runs offline as a CLI, a local web page or a library.",
+  "type": "module",
+  "main": "dist/analyzer.js",
+  "types": "dist/analyzer.d.ts",
+  "bin": { "mc-crash": "bin/cli.js" },
+  "files": ["dist", "bin", "web", "serve.js"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node serve.js",
+    "test": "node --test test/analyzer.test.js"
+  },
+  "keywords": ["minecraft", "crash report", "latest.log", "fabric", "forge", "neoforge", "quilt", "modpack", "exit code 1"],
+  "homepage": "https://mctoolbox.net/crash-report-analyzer",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.6.0" }
+}
