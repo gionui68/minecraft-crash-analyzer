@@ -92,6 +92,8 @@ New crash patterns are welcome. Add a short sample log to `test/fixtures`, a mat
 
 This analyzer is part of [MC Toolbox](https://mctoolbox.net), a free collection of Minecraft tools: command generators, a [modpack converter](https://mctoolbox.net/zip-to-mrpack), schematics, pixel art patterns and more.
 
+Every tool, grouped by task, is listed in [Awesome Minecraft Online Tools](https://github.com/gionui68/awesome-minecraft-online-tools).
+
 ## License
 
 MIT
