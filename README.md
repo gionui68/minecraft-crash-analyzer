@@ -2,7 +2,7 @@
 
 Paste a Minecraft crash report or `latest.log` and get the likely cause in plain English: missing dependencies, duplicate mods, the wrong Java version, out of memory, Mixin failures, client-only mods on a server, broken JAR files, graphics driver errors and more.
 
-**Use it online, no install:** [mctoolbox.net/crash-report-analyzer](https://mctoolbox.net/crash-report-analyzer)
+**Use it online, no install:** [mctoolbox.net/crash-report-analyzer](https://mctoolbox.net/crash-report-analyzer) (supports Java 25 / Minecraft 26.4.1, Fabric, NeoForge, Forge, and Quilt crash logs directly in the browser).
 
 This repository is the same analyzer as a standalone package you can run on your own machine. It has no runtime dependencies and works fully offline.
 
@@ -90,7 +90,7 @@ New crash patterns are welcome. Add a short sample log to `test/fixtures`, a mat
 
 ## More Minecraft tools
 
-This analyzer is part of [MC Toolbox](https://mctoolbox.net), a free collection of Minecraft tools: command generators, a [modpack converter](https://mctoolbox.net/zip-to-mrpack), schematics, pixel art patterns and more.
+This analyzer is part of [MC Toolbox](https://mctoolbox.net), a collection of 155 browser-based Minecraft tools for Java 26.4.1 and Bedrock 26.71: [MRPack to ZIP Converter](https://mctoolbox.net/mrpack-to-zip), [ZIP to MRPack Converter](https://mctoolbox.net/zip-to-mrpack), [Pack Converter](https://mctoolbox.net/pack-converter), [Datapack Studio](https://mctoolbox.net/datapack-studio), [Minecraft Schematic Converter](https://mctoolbox.net/minecraft-schematic-converter), and [Seed Map](https://mctoolbox.net/seed-map).
 
 Every tool, grouped by task, is listed in [Awesome Minecraft Online Tools](https://github.com/gionui68/awesome-minecraft-online-tools).
 
